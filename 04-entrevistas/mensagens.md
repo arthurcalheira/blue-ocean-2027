@@ -4,15 +4,15 @@ Enviar poucas por hora e começar com o nome da empresa. Em 17/12 o WhatsApp Web
 
 ## Empresa (chega na recepção)
 
-> Olá, pessoal da [empresa]! Me chamo [seu nome], sou estudante do ensino médio e estou numa competição internacional de empreendedorismo. Estou conversando com donos de empresas sobre os desafios de gestão da equipe. Vocês poderiam me passar o contato do(a) proprietário(a), ou encaminhar esta mensagem para ele(a)? Seria uma chamada de vídeo de 15 minutos, e não vendo nada.
+> Olá, pessoal da [empresa]! Me chamo Bernardo, sou estudante do ensino médio e estou numa competição internacional de empreendedorismo. Estou conversando com donos de empresas sobre os desafios de gestão da equipe. Vocês poderiam me passar o contato do(a) proprietário(a), ou encaminhar esta mensagem para ele(a)? Seria uma chamada de vídeo de 15 minutos, e não vendo nada.
 
 ## Contador ou empresa de SST
 
-> Olá! Me chamo [seu nome], sou estudante do ensino médio e estou numa competição internacional de empreendedorismo. Estou pesquisando como pequenas empresas estão lidando com a nova NR-1 (riscos psicossociais). Eu gostaria de conversar 15 minutos por vídeo com alguém da equipe sobre o que os clientes de vocês têm perguntado e feito. Não vendo nada.
+> Olá! Me chamo Bernardo, sou estudante do ensino médio e estou numa competição internacional de empreendedorismo. Estou pesquisando como pequenas empresas estão lidando com a nova NR-1 (riscos psicossociais). Eu gostaria de conversar 15 minutos por vídeo com alguém da equipe sobre o que os clientes de vocês têm perguntado e feito. Não vendo nada.
 
 ## Concorrente (orçamento)
 
-> Olá! Me chamo [seu nome], sou estudante e estou fazendo uma pesquisa de mercado sobre soluções para a NR-1 (riscos psicossociais) para uma competição de empreendedorismo. Vocês poderiam me informar como funciona e quanto custaria o serviço para uma empresa de 20 funcionários, sem setor de RH?
+> Olá! Me chamo Bernardo, sou estudante e estou fazendo uma pesquisa de mercado sobre soluções para a NR-1 (riscos psicossociais) para uma competição de empreendedorismo. Vocês poderiam me informar como funciona e quanto custaria o serviço para uma empresa de 20 funcionários, sem setor de RH?
 
 ## Lembrete (2 dias depois)
 
@@ -24,7 +24,7 @@ Enviar poucas por hora e começar com o nome da empresa. Em 17/12 o WhatsApp Web
 
 > Olá, tudo bem?
 >
-> Obrigado pelo retorno pelo WhatsApp. Me chamo [seu nome], sou estudante do ensino médio e estou participando da Blue Ocean Student Entrepreneur Competition.
+> Obrigado pelo retorno pelo WhatsApp. Me chamo Bernardo, sou estudante do ensino médio e estou participando da Blue Ocean Student Entrepreneur Competition.
 >
 > Não se trata de uma proposta comercial. Estou fazendo uma pesquisa com donos de pequenas e médias empresas para entender os desafios da gestão da equipe.
 >

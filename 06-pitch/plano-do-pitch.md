@@ -8,6 +8,10 @@ Vídeo de 3 a 5 minutos, em inglês.
 2. **Ideia e as 3 ferramentas (~2 min).**
 3. **Provas, números e fechamento (o restante).**
 
+## História pessoal (palavras do autor)
+
+> "Eu me importo com saúde mental no trabalho pois eu já passei por situações nessa seara que prejudicaram meus estudos. Também nos esportes pude experimentar os danos que a perda do prazer na atividade gera na performance."
+
 ## Cuidados
 
 - Os jurados são internacionais: apresentar o esgotamento em pequenas empresas como problema global, e o Brasil como mercado de lançamento.
@@ -30,3 +34,8 @@ Vídeo de 3 a 5 minutos, em inglês.
 | Janeiro | Piloto e mais entrevistas, se for enviar uma versão melhor |
 | 21/02 | Prazo final |
 
+## Objetivos do autor
+
+1. Aprender a usar o Claude para estruturar ideias reais
+2. Ganhar dinheiro ou criar um negócio real
+3. Participar da competição, ganhar e colocar no currículo
