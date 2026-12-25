@@ -36,10 +36,13 @@ Pontos que costumam confundir:
 ## Situação no STF (ADPF 1.316)
 
 - 25/06/2026: multas dos itens psicossociais suspensas por 90 dias; confirmado pelo Plenário em 18/08
-- 24/09/2026: prorrogado por mais 90 dias, até **cerca de 23/12/2026**
-- A obrigação continua valendo; só as multas estão suspensas
+- 24/09/2026: prorrogado por mais 90 dias, até cerca de 23/12/2026
+- 17/12/2026: prorrogado de novo por mais 90 dias, a contar de 23/12/2026, até **março de 2027** (cerca de 23/03, pela contagem; as notícias não dão o dia exato)
+- **Por quê:** o STF tenta um acordo entre governo e entidades sobre critérios mais claros. A AGU recebeu contribuições até 02/12, mas ainda não tinha enviado o resultado ao STF
+- A suspensão vale para as multas e outras sanções de cinco itens: 1.5.3.1.4, 1.5.3.2.1, 1.5.4.4.2.1, 1.5.4.4.2.2 e 1.5.4.4.5.3
+- A obrigação continua valendo; só as punições desses itens estão suspensas
 
-Última verificação: 19/11/2026. **Conferir de novo antes do pitch.**
+Última verificação: 25/12/2026. **Conferir de novo antes do pitch.**
 
 ## Duas dores diferentes
 
@@ -51,6 +54,9 @@ Pontos que costumam confundir:
 - [Portaria 1.419/2024](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2024/portaria-mte-no-1-419-nr-01-gro-nova-redacao.pdf/view)
 - [MTE: perguntas e respostas GRO/PGR, maio/2026](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/manuais-e-publicacoes/2026/perguntas-e-respostas-gro-pgr-maio-2026)
 - [MTE: notícia com o guia de riscos psicossociais, 2025](https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2025/abril/inclusao-de-fatores-de-risco-psicossociais-no-gro-comeca-em-carater-educativo-a-partir-de-maio)
-- [LegisWeb: prorrogação](https://www.legisweb.com.br/noticia/?id=34443)
+- [LegisWeb: prorrogação de setembro](https://www.legisweb.com.br/noticia/?id=34443)
+- [STF: prorrogação até março](https://noticias.stf.jus.br/postsnoticias/riscos-psicossociais-no-trabalho-stf-prorroga-ate-marco-suspensao-de-penalidades-previstas-na-nr-1/) (página oficial; lida só pelo resumo da busca)
+- [Contábeis: prorrogação de dezembro](https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/)
+- [FBHA: prorrogação de dezembro](https://fbha.portaldocomercio.org.br/noticias-do-setor/stf-prorroga-ate-marco-de-2027-a-suspensao-de-multas-da-nr-1-sobre-riscos-psicossociais/)
 - [ENAP: NR-17](https://bibliotecadigital.enap.gov.br/bitstream/1/7647/5/Modulo%205.pdf)
 - [Canal da Ética: dispensa do PGR](https://canaldaetica.com.br/blog/nr-1-para-pequenas-empresas-guia-simplificado/)

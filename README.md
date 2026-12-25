@@ -4,7 +4,7 @@ Projeto para a **Blue Ocean Student Entrepreneur Competition 2027**: ajudar pequ
 
 > Versão pública: a entrevista está anonimizada e a transcrição não está incluída.
 
-Atualizado em 22/12/2026.
+Atualizado em 22/12/2026 (situação no STF: 25/12/2026).
 
 ## A ideia hoje
 
@@ -29,9 +29,9 @@ Ainda é hipótese. Nenhuma entrevista que conte para a regra de decisão foi fe
 ## Datas
 
 - **23/12/2026, 10h:** live com especialista da Indexmed
-- **~23/12/2026:** fim previsto da suspensão das multas no STF (conferir se houve nova decisão)
 - **31/12/2026:** meta pessoal para o pitch, versão 1
 - **21/02/2027:** prazo de envio (uma fonte fala em 22/02; confirmar no site oficial)
+- **~23/03/2027:** fim previsto da suspensão das multas no STF, prorrogada em 17/12 (conferir de novo antes do pitch)
 
 ## Onde está cada coisa
 
