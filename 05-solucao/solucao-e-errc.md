@@ -13,7 +13,9 @@ Um assistente que ajuda o dono de uma pequena empresa sem RH a colocar em práti
 3. O dono recebe lembretes e marca o que fez
 4. O histórico fica guardado como registro
 
-O diferencial está nos passos 3 e 4. Os passos 1 e 2 já existem no mercado.
+Atenção: em 25/12 vimos que os quatro passos já existem em outros sistemas ([concorrentes](../03-mercado/concorrentes.md)). A nova hipótese de diferencial é **ajudar o dono sem RH a fazer a ação**: o primeiro passo, o que dizer à equipe, o que fazer quando trava e se funcionou. O plano pode vir pronto de outra pessoa.
+
+A [demonstração](../08-demonstracao) mostra essa versão, sem pesquisa própria.
 
 ## Matriz ERRC
 
@@ -35,7 +37,7 @@ O diferencial está nos passos 3 e 4. Os passos 1 e 2 já existem no mercado.
 
 - Os donos deixam mesmo de executar os planos que recebem? (pergunta 13 do roteiro)
 - Quem paga: o dono, o contador ou a empresa de SST?
-- Só acompanhar o plano é diferente o bastante para ser um oceano azul?
+- Só acompanhar o plano não basta. Ajudar a fazer é diferente o bastante para ser um oceano azul?
 
 ## A fazer
 

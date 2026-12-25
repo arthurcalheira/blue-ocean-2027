@@ -4,18 +4,36 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## O que é este repositório
 
-Não há código, build, lint nem testes: são documentos em Markdown (mais alguns PDFs e um CSV), em português, de um projeto para a Blue Ocean Student Entrepreneur Competition 2027. O produto final é um vídeo de pitch de 3 a 5 minutos, **em inglês**. O projeto propõe ajudar pequenas empresas brasileiras (10 a 49 funcionários, sem RH) a lidar com os riscos psicossociais exigidos pela NR-1.
+São documentos em Markdown (mais alguns PDFs e um CSV), em português, e duas peças clicáveis (`07-prototipo` e `08-demonstracao`), de um projeto para a Blue Ocean Student Entrepreneur Competition 2027. O produto final é um vídeo de pitch de 3 a 5 minutos, **em inglês**. O projeto propõe ajudar pequenas empresas brasileiras (10 a 49 funcionários, sem RH) a lidar com os riscos psicossociais exigidos pela NR-1.
 
-Não construir app antes das entrevistas (decisão registrada em `DECISOES.md`). O piloto previsto em `05-solucao/piloto.md` é feito à mão, sem código.
+Não construir a plataforma de verdade (login, banco de dados, servidor) antes das entrevistas: só a demonstração com dados fictícios foi liberada em 25/12 (ver `DECISOES.md`). O piloto previsto em `05-solucao/piloto.md` é feito à mão, sem código.
 
 Para ler um PDF no terminal: `pdftotext -layout arquivo.pdf -`
+
+## Código
+
+- `07-prototipo`: HTML, CSS e JavaScript puros, para celular. Abre direto no navegador, sem build.
+- `08-demonstracao`: Vite, React, TypeScript, Tailwind e shadcn/ui sobre **Base UI** (usa `render={<a />}`, não `asChild`), com TanStack Table **v9**. Não há testes automáticos.
+
+```bash
+cd 08-demonstracao
+npm install
+npm run dev
+npm run build   # confere os tipos e gera um único dist/index.html
+npm run lint
+```
+
+- `src/lib/dados.ts` tem a empresa fictícia, as ações e os guias; `src/lib/textos.ts` tem os textos da tela. Todo texto existe em `pt` e `en`.
+- `src/lib/estado.tsx` guarda o estado: toda mudança passa por um comando e gera um evento no histórico, que nunca é editado. "Atrasada" é calculada, não é uma situação.
+- "Hoje" é fixo (`HOJE`), para o vídeo sair sempre igual.
+- Só dados fictícios. Manter visíveis o aviso de demonstração, o "não substitui o PGR nem a AEP" e o aviso de guia sem revisão.
 
 ## Como as partes se ligam
 
 As pastas numeradas seguem a lógica do projeto: regras da competição → problema → mercado → entrevistas → solução → pitch. As dependências que não aparecem olhando um arquivo só:
 
 - **As entrevistas decidem o resto.** `04-entrevistas/regra-de-decisao-e-hipoteses.md` tem a regra seguir/ajustar/mudar, o placar e as hipóteses H1 a H9. Os blocos de `roteiro-dono.md` citam a hipótese que cada um testa. `05-solucao` e `06-pitch` são rascunho até a regra ser aplicada.
-- **O diferencial vem dos concorrentes.** O diagnóstico (pesquisa anônima, painel) já existe no mercado; a aposta é o acompanhamento da execução do plano de ação. Isso se apoia só no que os sites dos concorrentes não mencionam. Uma resposta nova em `03-mercado/concorrentes.md` pode derrubar `05-solucao/solucao-e-errc.md`.
+- **O diferencial vem dos concorrentes.** O diagnóstico e o acompanhamento do plano já existem no mercado; a aposta, ainda hipótese, é ajudar o dono sem RH a fazer cada ação. Isso se apoia só no que os sites dos concorrentes não mencionam. Uma resposta nova em `03-mercado/concorrentes.md` pode derrubar `05-solucao/solucao-e-errc.md`.
 - **O pitch é avaliado por critérios fixos**, em `01-competicao/regras-e-criterios.md`: exige as três ferramentas (Strategy Canvas, Três Níveis de Não-Clientes, ERRC) e diferenciação **com** baixo custo.
 
 ## Onde atualizar quando algo muda

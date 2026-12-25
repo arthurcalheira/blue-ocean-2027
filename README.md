@@ -4,11 +4,11 @@ Projeto para a **Blue Ocean Student Entrepreneur Competition 2027**: ajudar pequ
 
 > Versão pública: a entrevista está anonimizada e a transcrição não está incluída.
 
-Atualizado em 22/12/2026 (situação no STF: 25/12/2026).
+Atualizado em 25/12/2026.
 
 ## A ideia hoje
 
-Os concorrentes já fazem o diagnóstico (questionário anônimo e painel), e alguns geram um plano de ação. A hipótese é ocupar o **depois do plano**: ajudar o dono a executar as ações, em linguagem simples, com lembretes e registro do que foi feito.
+Os concorrentes já fazem o diagnóstico (questionário anônimo e painel), e vários também geram e acompanham o plano de ação. A hipótese é **ajudar o dono sem RH a fazer cada ação**: por onde começar, o que dizer à equipe, o que fazer quando trava e se funcionou.
 
 Ainda é hipótese. Nenhuma entrevista que conte para a regra de decisão foi feita.
 
@@ -21,10 +21,11 @@ Ainda é hipótese. Nenhuma entrevista que conte para a regra de decisão foi fe
 | Entrevistas com donos | 0 de 10 válidas (1 de treino, em 13/12) |
 | Entrevistas com contadores | 0 de 2 ou 3 |
 | Conversa com a psicóloga | Pendente |
-| Concorrentes | 11 mapeados; IntegraNR e Indexmed pesquisados |
+| Concorrentes | 13 mapeados; 7 sites lidos, nenhum sistema testado |
 | ERRC | Rascunho |
 | Strategy Canvas e Três Níveis de Não-Clientes | A fazer |
-| Protótipo, roteiro e vídeo | A fazer |
+| Protótipo de celular e demonstração com 7 telas | Prontos, com dados fictícios; guias sem revisão profissional |
+| Roteiro e vídeo | A fazer |
 
 ## Datas
 
@@ -41,6 +42,8 @@ Ainda é hipótese. Nenhuma entrevista que conte para a regra de decisão foi fe
 - [`04-entrevistas`](04-entrevistas): regra de decisão, hipóteses, roteiros, entrevista 1 e contatos
 - [`05-solucao`](05-solucao): solução, ERRC e piloto
 - [`06-pitch`](06-pitch): plano do vídeo e cronograma
+- [`07-prototipo`](07-prototipo): protótipo de celular, clicável
+- [`08-demonstracao`](08-demonstracao): demonstração com as 7 telas, para o vídeo
 - [`DECISOES.md`](DECISOES.md): o que foi decidido e por quê
 
 ## Próximos passos

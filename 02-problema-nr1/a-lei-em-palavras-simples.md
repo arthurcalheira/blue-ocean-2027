@@ -38,7 +38,7 @@ Pontos que costumam confundir:
 - 25/06/2026: multas dos itens psicossociais suspensas por 90 dias; confirmado pelo Plenário em 18/08
 - 24/09/2026: prorrogado por mais 90 dias, até cerca de 23/12/2026
 - 17/12/2026: prorrogado de novo por mais 90 dias, a contar de 23/12/2026, até **março de 2027** (cerca de 23/03, pela contagem; as notícias não dão o dia exato)
-- **Por quê:** o STF tenta um acordo entre governo e entidades sobre critérios mais claros. A AGU recebeu contribuições até 02/12, mas ainda não tinha enviado o resultado ao STF
+- **Por quê:** o STF tenta um acordo entre governo e entidades sobre critérios mais claros. A AGU recebeu 239 contribuições até 02/12 e [informou em 21/12](https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-conclui-tomada-de-subsidios-sobre-fatores-de-risco-psicossocial-no-trabalho) que concluiu a consulta. O Ministério do Trabalho ainda vai avaliar o material antes de enviar ao STF, sem data marcada
 - A suspensão vale para as multas e outras sanções de cinco itens: 1.5.3.1.4, 1.5.3.2.1, 1.5.4.4.2.1, 1.5.4.4.2.2 e 1.5.4.4.5.3
 - A obrigação continua valendo; só as punições desses itens estão suspensas
 
